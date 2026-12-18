@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" role="img" aria-label="Illustration immobilière MON RÉSEAU">
+  <rect width="1200" height="800" fill="#F5F6F8"/>
+  <circle cx="920" cy="174" r="86" fill="#f97d1b" opacity=".14"/>
+  <path d="M0 625 316 485l223 74 251-159 410 165v235H0Z" fill="#e9edf2"/>
+  <path d="M220 630V345l180-139 180 139v285" fill="#fff" stroke="#022b60" stroke-width="12" stroke-linejoin="round"/>
+  <path d="M185 350 400 184l215 166" fill="none" stroke="#f97d1b" stroke-width="18" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M345 630V447h110v183M280 386h65v70h-65zM455 386h65v70h-65z" fill="#e6ebf1" stroke="#022b60" stroke-width="9"/>
+  <path d="M650 630V425l140-106 140 106v205" fill="#f9fafb" stroke="#022b60" stroke-width="11" stroke-linejoin="round"/>
+  <path d="M625 429 790 302l165 127" fill="none" stroke="#f97d1b" stroke-width="16" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M760 630V493h61v137M686 451h54v62h-54zM838 451h54v62h-54z" fill="#e6ebf1" stroke="#022b60" stroke-width="8"/>
+  <path d="M0 631h1200" stroke="#022b60" stroke-width="11" opacity=".14"/>
+  <text x="600" y="728" text-anchor="middle" fill="#022b60" font-family="Arial,sans-serif" font-size="34" font-weight="700" letter-spacing="8">MON RÉSEAU</text>
+  <text x="600" y="765" text-anchor="middle" fill="#728094" font-family="Arial,sans-serif" font-size="15" letter-spacing="3">VOTRE PROJET IMMOBILIER</text>
+</svg>
